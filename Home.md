@@ -17,4 +17,9 @@
 ### Requirements 
 * LPC824
   * https://www.nxp.com/docs/en/data-sheet/LPC82X.pdf
+  * how to program and debug
+  * Oscillator? 
+* Wire antenna
+* Battery Power
+* 
 
