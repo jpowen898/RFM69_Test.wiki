@@ -16,4 +16,5 @@
 # Transmitter board
 ### Requirements 
 * LPC824
+  * https://www.nxp.com/docs/en/data-sheet/LPC82X.pdf
 
