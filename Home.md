@@ -14,5 +14,6 @@
 
 
 # Transmitter board
-
+### Requirements 
+* LPC824
 
