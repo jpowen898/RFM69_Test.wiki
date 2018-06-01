@@ -21,6 +21,7 @@
 ### Requirements 
 * LPC824
   * https://www.nxp.com/docs/en/data-sheet/LPC82X.pdf
+  * Reference schematic: https://www.nxp.com/downloads/en/schematics/LPC824_Xpresso_v2_schematic_Rev_B1.pdf
   * how to program and debug
   * Oscillator? 
 * Wire antenna
