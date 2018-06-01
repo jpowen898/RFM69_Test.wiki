@@ -20,6 +20,9 @@
   * how to program and debug
   * Oscillator? 
 * Wire antenna
-* Battery Power
-* 
+* Battery power??
+* Power switch
+* Reset button
+* LEDs
+* Buzzer??
 
