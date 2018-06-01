@@ -15,7 +15,7 @@
 
 
 # Receiver board
-
+* Directional antenna
 
 # Transmitter board
 ### Requirements 
