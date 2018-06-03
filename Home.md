@@ -7,11 +7,14 @@
   * 2 SRCLK
   * 2 RCLK
   * 1 Reset pin, connected to both CLR pins on the shifter
-* 16 resistors 
-* 2 8 bit shifters
+* 16 resistors or 32
+* 2 8 bit shifters or 1 32-bit and a 4-digit seven-segment
+* 4-digit seven-segment display:
+   * https://octopart.com/ldq-a512ri-lumex-548693
 
 ### Candidate 8 bit Shifter chip
 * http://www.ti.com/lit/ds/symlink/sn74hc595.pdf 
+* 32 bit ?? https://datasheet.octopart.com/LDQ-A512RI-Lumex-datasheet-153509.pdf
 
 
 # Receiver board
