@@ -1,6 +1,6 @@
 # Seven segment board
 ### Requirements 
-* 9 pins
+* 4-5 pins
   * Vcc 2-6V
   * Gnd
   * 1 Serial
