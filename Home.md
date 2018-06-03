@@ -3,10 +3,8 @@
 * 9 pins
   * Vcc 2-6V
   * Gnd
-  * 2 Serial in - LL Vcc
-  * 2 SRCLK
-  * 2 RCLK
-  * 1 Reset pin, connected to both CLR pins on the shifter
+  * 1 Serial
+  * 1 CLK
 * 16 resistors or 32
 * 2 8 bit shifters or 1 32-bit and a 4-digit seven-segment
 * 4-digit seven-segment display:
