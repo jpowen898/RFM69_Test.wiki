@@ -6,7 +6,7 @@
   * 1 Serial
   * 1 CLK
 * 16 resistors or 32
-* 2 8 bit shifters or 1 32-bit and a 4-digit seven-segment
+* Use 4 8 bit shifters, tie last output to next input
 * 4-digit seven-segment display:
    * https://octopart.com/ldq-a512ri-lumex-548693
 
