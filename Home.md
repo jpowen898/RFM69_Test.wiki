@@ -10,7 +10,7 @@
 * 32 resistors
 * 4 8-bit shifters
   * Tie all CLK, OE, and CLR pins to each other
-  * Tie outputs to inputs
+  * Tie QH to inputs in sequence
 * 4-digit seven-segment display:
    * https://octopart.com/ldq-a512ri-lumex-548693
 
