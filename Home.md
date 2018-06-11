@@ -15,7 +15,7 @@
    * https://octopart.com/ldq-a512ri-lumex-548693
 
 ### Candidate 8 bit Shifter chip
-* http://www.ti.com/lit/ds/symlink/sn74hc595.pdf 
+* http://www.ti.com/lit/ds/symlink/sn74hc595b.pdf
 * 32 bit ?? https://datasheet.octopart.com/LDQ-A512RI-Lumex-datasheet-153509.pdf
 
 
