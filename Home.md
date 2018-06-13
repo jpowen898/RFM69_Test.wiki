@@ -5,8 +5,8 @@
   * Gnd
   * 1 Serial
   * 1 CLK
-  * Output enable switch?
-  * Clr pin?
+  * 1 CLR
+  * Output enable jumper
 * 32 resistors
 * 4 8-bit shifters
   * Tie all CLK, OE, and CLR pins to each other
