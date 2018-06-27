@@ -23,12 +23,14 @@
 * LPC824
   * https://www.nxp.com/docs/en/data-sheet/LPC82X.pdf
   * Reference schematic: https://www.nxp.com/downloads/en/schematics/LPC824_Xpresso_v2_schematic_Rev_B1.pdf
-  * how to program and debug
-    * SWD using St-Link V2?
-    * https://www.amazon.com/Electronics-Emulator-Simulator-Programmer-Programming/dp/B07CW72FKH/ref=sr_1_3?ie=UTF8&qid=1530072616&sr=8-3&keywords=St-Link+V2&dpID=51poC6TeffL&preST=_SY300_QL70_&dpSrc=srch
   * Oscillator? Do I need one?
+* how to program and debug
+  * SWD using St-Link V2?
+  * https://www.amazon.com/Electronics-Emulator-Simulator-Programmer-Programming/dp/B07CW72FKH/ref=sr_1_3?ie=UTF8&qid=1530072616&sr=8-3&keywords=St-Link+V2&dpID=51poC6TeffL&preST=_SY300_QL70_&dpSrc=srch
 * Wire antenna
-* Battery power??
+* Battery powered
+  * Coin cell 3.3V
+  * Power Regulator
 * Power switch
 * Reset button
 * LEDs
