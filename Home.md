@@ -17,6 +17,9 @@
 
 # Receiver board
 * Directional antenna
+  * This one? http://www.flytron.com/antennas-filters/125-900mhz-3-element-yagi-antenna.html
+* Use Seven Segment board to display ssi
+* Battery Power?
 
 # Transmitter board
 ### Requirements 
