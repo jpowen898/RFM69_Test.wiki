@@ -39,3 +39,12 @@
 * LEDs
 * Buzzer??
 
+
+### Design Prototyping board
+Built to be a transmitter or receiver
+* 5 Pin SWD interface
+* 5 Pin seven segment display interface
+* 1 Serial out Debug Pin
+* Recommended power Regulator
+   * Can be powered by a Coin Cell or external power.
+* RFM69 
