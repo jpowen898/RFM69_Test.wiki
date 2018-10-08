@@ -40,7 +40,8 @@
 * Buzzer??
 
 
-### Design Prototyping board
+# Prototyping board
+### Requirements 
 Built to be a transmitter or receiver
 * 5 Pin SWD interface
 * 5 Pin seven segment display interface
@@ -48,3 +49,7 @@ Built to be a transmitter or receiver
 * Recommended power Regulator
    * Can be powered by a Coin Cell or external power.
 * RFM69 
+* Antennas (switch between either with jumpers or 0 ohm resistor)
+   * Trace Antenna 
+   * Wire antenna 
+   * External directional antenna
