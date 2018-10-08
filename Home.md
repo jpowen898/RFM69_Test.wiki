@@ -11,19 +11,19 @@ Built to be a transmitter or receiver
    * Trace Antenna 
    * Wire antenna 
    * External directional antenna
-* Buzzer??
+* Interface for an External Buzzer
 
 # Seven segment board
 ### Requirements 
-* 4-5 pins
-  * Vcc 2-6V
-  * Gnd
-  * 1 Serial
-  * 1 CLK
-  * 1 CLR
-  * Output enable jumper
-* 32 resistors
-* 4 8-bit shifters
+* 5 pins
+  * Vcc - Power in 2-6V
+  * Gnd - Ground
+  * SER - Serial In
+  * SRCLK
+  * RCLK
+* 32 resistors 
+  * 0402 330 Ohm
+* 4 8-bit Shift Registers
   * OE tied to power, CLR tied to GND
   * Tie QH to inputs in sequence
   * http://www.ti.com/lit/ds/symlink/sn74hc595b.pdf
