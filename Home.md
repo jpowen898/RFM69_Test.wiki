@@ -30,12 +30,6 @@ Built to be a transmitter or receiver
 * 4-digit seven-segment display:
    * https://octopart.com/ldq-a512ri-lumex-548693
 
-# Receiver board
-* Directional antenna
-  * This one? http://www.flytron.com/antennas-filters/125-900mhz-3-element-yagi-antenna.html
-* Use Seven Segment board to display ssi
-* Battery Power?
-
 # Transmitter board
 ### Requirements 
 * LPC824
@@ -53,3 +47,11 @@ Built to be a transmitter or receiver
 * Reset button
 * LEDs
 * Buzzer??
+
+
+# Receiver board
+Just use Prototyping board
+* Directional antenna
+  * This one? http://www.flytron.com/antennas-filters/125-900mhz-3-element-yagi-antenna.html
+* Use Seven Segment board to display ssi
+* Battery Power?
