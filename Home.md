@@ -41,8 +41,8 @@
 
 
 # Prototyping board
-### Requirements 
 Built to be a transmitter or receiver
+### Requirements 
 * 5 Pin SWD interface
 * 5 Pin seven segment display interface
 * 1 Serial out Debug Pin
