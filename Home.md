@@ -1,3 +1,18 @@
+# Prototyping board
+Built to be a transmitter or receiver
+### Requirements 
+* 5 Pin SWD interface
+* 5 Pin seven segment display interface
+* 1 Serial out Debug Pin
+* Recommended power Regulator
+   * Can be powered by a Coin Cell or external power.
+* RFM69 
+* Antennas (switch between either with jumpers or 0 ohm resistor)
+   * Trace Antenna 
+   * Wire antenna 
+   * External directional antenna
+* Buzzer??
+
 # Seven segment board
 ### Requirements 
 * 4-5 pins
@@ -9,7 +24,7 @@
   * Output enable jumper
 * 32 resistors
 * 4 8-bit shifters
-  * Tie all CLK, OE, and CLR pins to each other
+  * OE tied to power, CLR tied to GND
   * Tie QH to inputs in sequence
   * http://www.ti.com/lit/ds/symlink/sn74hc595b.pdf
 * 4-digit seven-segment display:
@@ -38,18 +53,3 @@
 * Reset button
 * LEDs
 * Buzzer??
-
-
-# Prototyping board
-Built to be a transmitter or receiver
-### Requirements 
-* 5 Pin SWD interface
-* 5 Pin seven segment display interface
-* 1 Serial out Debug Pin
-* Recommended power Regulator
-   * Can be powered by a Coin Cell or external power.
-* RFM69 
-* Antennas (switch between either with jumpers or 0 ohm resistor)
-   * Trace Antenna 
-   * Wire antenna 
-   * External directional antenna
