@@ -56,3 +56,20 @@ Just use Prototyping board
   * This one? http://www.flytron.com/antennas-filters/125-900mhz-3-element-yagi-antenna.html
 * Use Seven Segment board to display ssi
 * Battery Power?
+
+# RadioHead Code Modifications
+Added """
+#ifdef  TARGET_LPC824
+#define SPI_MOSI 	D11
+#define SPI_MISO 	D12
+#define SPI_CLK  	D13
+#else
+#define SPI_MOSI 	PB_15
+#define SPI_MISO 	PB_14
+#define SPI_CLK  	PB_13
+#endif
+""" to RHHardwareSPI.cpp
+and 
+"""
+#define RH_PLATFORM_MBED             11
+""" to RadioHead.h
