@@ -58,7 +58,7 @@ Just use Prototyping board
 * Battery Power?
 
 # RadioHead Code Modifications
-Added """
+Added --
 #ifdef  TARGET_LPC824
 #define SPI_MOSI 	D11
 #define SPI_MISO 	D12
@@ -68,8 +68,7 @@ Added """
 #define SPI_MISO 	PB_14
 #define SPI_CLK  	PB_13
 #endif
-""" to RHHardwareSPI.cpp
-and 
-"""
+-- to RHHardwareSPI.cpp
+and --
 #define RH_PLATFORM_MBED             11
-""" to RadioHead.h
+-- to RadioHead.h
